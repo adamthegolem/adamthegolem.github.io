@@ -34,13 +34,13 @@ export default defineContentConfig({
       source: 'prints/*.md',
       schema: z.object({
         profile: z.string(),
-        highlightedSkills: z.array(z.string()),
+        highlightedSkills: z.array(z.string()).default([]),
+        hiddenSkills: z.array(z.string()).default([]),
         url: z.string(),
         company: z.string(),
         date: z.string(),
         status: z.enum(["edit", "pending", "rejected", "accepted", "abandoned"]).default("edit"),
         jobTitle: z.string(),
-        unsolicited: z.boolean().default(false),
         type: z.enum([
           "unsolicited",
           "listed",

@@ -9,7 +9,7 @@ highlightedSkills:
 - mechanical-components
 - project-management
 profile: Mekanisk konstruktør med systematisk hjerne & passion for produktionsvenligt design. Erfaren gruppearbejder men nyder at dykke ned i tekniske opgaver selvstændigt. Stærke kompetencer inden for Autodesk Inventor og parametrisk 3D-modellering, med praktisk erfaring fra udvikling af industrielle komponenter samt teknisk formidling på både dansk og engelsk.
-status: pending
+status: rejected
 date: 2026-06-08
 ---
 # Integreret designingeniør klar til mekanisk konstruktion

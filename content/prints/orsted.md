@@ -8,6 +8,7 @@ highlightedSkills:
 profile: Dokumentationsansvarlig produktudvikler med systematisk hjerne & flair for struktur. Primær ansvarlig for grafisk dokumentation og informationsstyring i lange, komplekse projektrapporter, med stærke kompetencer inden for brugercentrerede vejledninger, Office og teknisk formidling på tværs af fagområder.
 status: rejected
 date: 2026-06-03
+url: https://orsted.dk/karriere/ledige-stillinger/2026/06/32442-documentation-designer
 ---
 # Integreret designingeniør klar til at strukturere teknisk dokumentation
 Som nyuddannet integreret designingeniør med en stærk systematisk tankegang og stor passion for informationsstyring og teknisk dokumentation, søger jeg med stor interesse stillingen som Documentation Designer. Jeg ser rollen som den ideelle mulighed for at bringe min profil på banen som den strukturerede og proaktive specialist, der sikrer, at jeres dokumentation er opdateret, fejlfri og let tilgængelig for brugerne.

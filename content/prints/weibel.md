@@ -9,6 +9,7 @@ highlightedSkills:
 profile: Produktudvikler med teknisk hjerne & flair for formidling. Erfaren gruppearbejder men nyder at dykke selvstændigt ned i tekniske opgaver. Integreret designingeniør med stærke CAD-kompetencer (Inventor), brugerforståelse og bred indsigt i mekanik, elektronik og grafisk dokumentation.
 status: rejected
 date: 2026-06-02
+url: https://candidate.hr-manager.net/ApplicationInit.aspx?cid=1716&ProjectId=144187&DepartmentId=18956&MediaId=5
 ---
 # Nyuddannet designingeniør som naturligt bindeled til jeres produktion
 Som nyuddannet integreret designingeniør, der brænder for CAD, brugercentreret design og formidling og tværfagligt samarbejde, har jeg en naturlig interesse for stillingen som Teknisk Designer hos Weibel Scientific. Jeg ser den som en oplagt mulighed for at bringe min profil på banen som bindeled mellem R&D og produktion.

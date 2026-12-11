@@ -6,4 +6,5 @@ highlightedSkills:
 - project-management
 - stat-mech-dyn
 - mop
+status: abandoned
 ---

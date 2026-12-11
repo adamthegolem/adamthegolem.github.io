@@ -42,7 +42,7 @@ useHead(computed(() => {
     <div class="flex relative">
       <ul class=" grow">
         <li v-for="item in [
-          {icon: 'lucide:map-pin', label: t('Holbæk, Denmark||Holbæk'), to: undefined},
+          {icon: 'lucide:map-pin', label: t('Holbæk, Denmark (willing to move)||Holbæk (klar på at flytte)'), to: undefined},
           {...info.contactInfo.phoneNumber, to: undefined},
           {...info.links.email,
             label: 'adamdamgolan@gmail.com'
@@ -59,7 +59,8 @@ useHead(computed(() => {
           <UButton :label="item.label" :icon="item.icon" variant="link" :to="item.to" size="lg"></UButton>
         </li>
       </ul>
-      <NuxtImg src="/img/profile.jpg" class=" size-60 absolute right-0 rounded-full border-8 border-white dark:border-neutral-900 shadow-sm"></NuxtImg>
+      <NuxtImg v-if="false" src="/img/profile.jpg" class=" size-60 absolute right-0 rounded-full border-8 border-white dark:border-neutral-900 shadow-sm"></NuxtImg>
+      <NuxtImg src="/img/profile_4.jpg" class=" h-60 absolute right-0 rounded-3xl border-8 border-white dark:border-neutral-900 shadow-sm"></NuxtImg>
     </div>
   </div>
   <UContainer>
@@ -130,7 +131,7 @@ useHead(computed(() => {
               <p>{{ t(child.description) }}</p>
               <template v-for="table in [
                 {
-                  list: (child.subjects) ? info.idsToSkills(child.subjects).map(skill => ({
+                  list: (child.subjects) ? info.idsToSkills(child.subjects.concat(child.additionalSubjects?.filter(subject => page?.highlightedSkills?.includes(subject)) || [])).filter(skill => !page?.hiddenSkills?.includes(skill.id || '')).map(skill => ({
                     label: skill.name,
                     highlight: page?.highlightedSkills?.includes(skill.id || skill.name)
                   })) : undefined,
@@ -159,6 +160,7 @@ useHead(computed(() => {
                     </li>
                   </ul>
                 </UPageCard>
+
               </template>
               <span v-if="child.competences">
                 <b>{{ t('Competences||Kompetencer') }}:</b> {{ t(child.competences) }}

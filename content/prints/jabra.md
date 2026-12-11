@@ -9,6 +9,7 @@ highlightedSkills:
 profile: Integrated design engineer with a technical brain & flair for functional design. Experienced teamworker who also thrives during independent technical deep-dives. As a musician with a natural passion for audio, I combine strong CAD (Inventor) skills, user-centered design, and graphical documentation.
 status: pending
 date: 2026-06-02
+url: https://www.linkedin.com/jobs/view/4419009469/
 ---
 # Integrated design engineer ready to shape the future of professional user experiences
 As a newly graduated Integrated Design Engineer with a strong passion for hardware development, user interaction, and cross-functional collaboration, I am very interested in the Industrial Designer position at Jabra. I see this role as the perfect opportunity to utilize my multidisciplinary background to bridge the gap between design intent, technical execution, and manufacturing.

@@ -298,7 +298,7 @@ const filteredProjects = computed(() => {
                 :icon="`i-lucide-calendar-arrow-${!projectOrderAscending ? 'down' : 'up'}`"
                 variant="outline"
                 color="neutral"
-                @click="projectOrderAscending = !projectOrderAscending"
+                @click="() => {projectOrderAscending = !projectOrderAscending}"
               ></UButton>
             </UTooltip>
           </UFieldGroup>

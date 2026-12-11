@@ -8,7 +8,7 @@ highlightedSkills:
 - cad
 profile: Ambitious Iwith a strong foundation in parametric 3D modeling (Inventor), rapid prototyping, and user-centered design. Proven ability to manage full product workflows. Eager to apply a fast-learning technical mindset and international collaboration skills to drive innovation at Prent Denmark.
 date: 2026-05-27
-status: pending
+status: rejected
 ---
 # Integrated Design Engineer | Functional 3D Modeling & User-Centered Innovation
 

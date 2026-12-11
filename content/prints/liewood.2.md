@@ -7,7 +7,7 @@ highlightedSkills:
 - mop
 - rapid-prototyping
 profile: Integrated design engineer with a technical brain & flair for kids' product design. Experienced collaborator who also thrives during independent technical deep-dives. Combines strong CAD modeling (Inventor) with deep insights into children's ergonomics and safety requirements, via hands-on prototyping experience.
-status: pending
+status: rejected
 date: 2026-06-05
 url: https://www.linkedin.com/jobs/view/4410178568
 ---

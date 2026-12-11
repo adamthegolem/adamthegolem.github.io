@@ -602,7 +602,13 @@ export const useInfoStore = defineStore("infoStore", () => {
       id: "technical-documentation",
       name: "Technical Documentation||Teknisk dokumentation",
       icon: "lucide:clipboard-list"
-    }
+    },
+    {
+      id: "workshop-manufacturing",
+      name: "Workshop Manufacturing||Værksted & komponentfremstilling",
+      icon: "lucide:hammer",
+      description: "Machining, components adjustment, and mechanical assembly in a production environment.||Bearbejdning, tilpasning af komponenter og mekanisk montage i et produktionsmiljø.",
+    },
   ]
   function idsToProjects(ids: string[], projects: ProjectsCollectionItem[] | undefined) {
     if (projects == undefined) return ids.map(id => ({
@@ -678,8 +684,13 @@ export const useInfoStore = defineStore("infoStore", () => {
       ],
       additionalSubjects: [
         "market-research",
-        "oop",
+        // "oop",
         "technical-documentation",
+        "product-rendering",
+        "workshops",
+        "product-architecture",
+        "interdisciplinary-teamwork",
+        "workshop-manufacturing",
       ],
       projects: [
         // "Design of playground equipment||Design af udstyr til legepladser",
