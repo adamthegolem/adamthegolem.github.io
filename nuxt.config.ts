@@ -75,5 +75,10 @@ export default defineNuxtConfig({
     renderer: {
       anchorLinks: false,
     }
-  }
+  },
+  router: {
+    options: {
+      scrollBehaviorType: 'smooth',
+    },
+  },
 })
