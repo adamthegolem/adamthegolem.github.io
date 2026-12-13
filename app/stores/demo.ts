@@ -1,19 +1,36 @@
+import type { PageFeatureProps } from "@nuxt/ui"
+
 export const useDemoStore = defineStore('demoStore', () => {
   const langStore = useLanguageStore()
   const { t } = langStore
-  const sections: {
+  const sections = computed((): {
     icon: string,
     title: string,
     description?: string,
     path: string,
     thumbnail?: string,
-  }[] = [
+    features?: PageFeatureProps[]
+  }[] => [
     {
       icon: 'lucide:notebook-pen',
       title: 'Ideation||Idégenerering',
-      description: "Bringing this concept to life started with defining a solid base of ideas, generated and developed through creative techniques. An ideation session resulted in many similar ideas, with this one including and simplifying multiple musical concepts.||At føre dette koncept ud i livet startede med et solidt grundlag af idéer, der blev genereret og udviklet gennem kreativ teknik. En idégenererings-session mundede ud i mange lignende idéer, hvor denne inkluderede og simplificerede samtlige musikkoncepter.",
+      description: "Bringing this concept to life started with defining a solid base of ideas, generated and developed through creative techniques.||At føre dette koncept ud i livet startede med et solidt grundlag af idéer, der blev genereret og udviklet gennem kreativ teknik.",
       path: "ideation",
       thumbnail: "sketch1.svg",
+      features: [
+        {
+          description: t("An ideation session resulted in many similar ideas.||En idégenererings-session mundede ud i mange lignende idéer."),
+          icon: 'lucide:lightbulb',
+        },
+        {
+          description: t("The ideas were sketched and iterated on on paper and digitally.||Idéerne blev skitseret i iterationer på papir og digitalt."),
+          icon: 'lucide:pencil',
+        },
+        {
+          description: t("This one included and simplified multiple musical concepts.||Denne inkluderede og simplificerede samtlige musikkoncepter."),
+          icon: 'lucide:music',
+        },
+      ],
     },
     {
       title: t('CAD'),
@@ -30,7 +47,7 @@ export const useDemoStore = defineStore('demoStore', () => {
     {
       title: '3D Rendering||3D-rendering',
       icon: 'lucide:scan-box',
-      description: "Using Blender, the concept was rendered with realistic materials and lighting. The CAD files vector graphics were imported and edited, set up to be quickly and automatically be customized with the appropriate UI configurations, display material, and LED states and colors for different points in the product's use.||Ved brug af Blender blev konceptet renderet med realistiske materialer og lys. CAD-filerne og vektorgrafikken blev importeret og redigeret, samt sat op til hurtigt og automatisk blive ændret med de rette brugerfladekonfigurationer, display-materiale og LED stadier og farver til forskellige punkter under produktets brug.",
+      description: "Using Blender, the concept was rendered with realistic materials and lighting. The CAD files vector graphics were imported and edited, set up to quickly and automatically be customized with the appropriate UI configurations, display material, and LED states and colors for different points in the product's use.||Ved brug af Blender blev konceptet renderet med realistiske materialer og lys. CAD-filerne og vektorgrafikken blev importeret og redigeret, samt sat op til hurtigt og automatisk blive ændret med de rette brugerfladekonfigurationer, display-materiale og LED stadier og farver til forskellige punkter under produktets brug.",
       path: "rendering",
     },
     {
@@ -49,7 +66,14 @@ export const useDemoStore = defineStore('demoStore', () => {
       icon: 'lucide:printer-3d',
       path: "physical-prototyping",
     },
-  ]
+  ])
+  // const compSections = computed(() => sections.map(i => ({
+  //   ...i,
+  //   features: i.features?.map(j => ({
+  //     ...j,
+  //     description: langStore.t(j.description)
+  //   }))
+  // })))
   return {
     sections,
   }
