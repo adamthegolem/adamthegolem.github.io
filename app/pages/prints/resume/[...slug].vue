@@ -157,6 +157,7 @@ useHead(computed(() => {
                   <ul class=" list-disc columns-2 pl-8 gap-2">
                     <li v-for="tableItem in table.list.toSorted((a, b) => Number(b.highlight) - Number(a.highlight))">
                       <span :data-highlight="tableItem.highlight" class=" data-[highlight=true]:font-semibold data-[highlight=true]:underline">{{ t(tableItem.label) }}</span>
+                      <!-- <UIcon v-if="tableItem.highlight" name="lucide:sparkles" class="size-3 ms-1"></UIcon> -->
                     </li>
                   </ul>
                 </UPageCard>

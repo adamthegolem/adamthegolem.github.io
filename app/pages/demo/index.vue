@@ -40,7 +40,7 @@ const breadcrumbItems = computed<BreadcrumbItem[]>(() =>
   <UPageSection
     :title="t('Electronic Musical Instrument for Kids||Elektronisk musikinstrument til børn')"
     :headline="t('Project Demo||Projektdemo')"
-    icon="lucide:galaxy"
+    icon="lucide:sparkle"
   >
     <!-- <UTimeline
       :items=""
@@ -49,13 +49,62 @@ const breadcrumbItems = computed<BreadcrumbItem[]>(() =>
     >
 
     </UTimeline> -->
+    <UCard
+      :ui="{
+        root: 'lg:hidden',
+        body: 'p-0'
+      }"
+      variant="subtle"
+    >
+      <UNavigationMenu
+        orientation="vertical"
+        :items="[
+          {
+            label: t('Contents||Indhold'),
+            icon: 'lucide:table-of-contents',
+            children: demo.sections.map(x => ({
+              icon: x.icon,
+              label: t(x.title),
+              to: `#${x.path}`,
+              // trailingIcon: 'lucide:arrow-down'
+            }))
+          }
+        ]"
+        :ui="{
+          root: 'p-2',
+          // linkTrailingIcon: 'size-4',
+          // linkTrailing: 'ms-0',
+          // link: 'bg-muted rounded'
+        }"
+      >
+      </UNavigationMenu>
+    </UCard>
+    <!-- <UPageGrid
+      class="grid-cols-2 gap-3"
+    >
+      <UPageCard
+        v-for="section in demo.sections"
+        :icon="section.icon"
+        :title="t(section.title)"
+        variant="subtle"
+        :ui="{
+          leading: 'flex w-full justify-between',
+        }"
+      >
+        <template #leading>
+          <UIcon :name="section.icon" class="text-primary" :size="20"></UIcon>
+          <UIcon name="lucide:arrow-down" class="text-muted" :size="20"></UIcon>
+        </template>
+      </UPageCard>
+    </UPageGrid> -->
     <UCarousel
       :items="demo.sections"
       v-slot="{ item }"
       :ui="{
+        root: 'hidden lg:block',
         item: 'lg:basis-1/3',
         // container: 'p-1'
-        viewport: 'p-1'
+        viewport: 'p-1',
       }"
       dots
       arrows
@@ -84,53 +133,134 @@ const breadcrumbItems = computed<BreadcrumbItem[]>(() =>
     </UCarousel>
     
   </UPageSection>
-  <UPage
-    
+  <USeparator
+    icon="lucide:arrow-down"
+    :ui="{
+      icon: 'text-dimmed'
+    }"
+  ></USeparator>
+  <!-- <template #right>
+    <UPageAside>
+      
+    </UPageAside>
+  </template> -->
+  <!-- <UContentToc
+        :links="(demo.sections.map(i => ({
+          id: i.path,
+          text: t(i.title),
+        })) as ContentTocLink[])"
+        highlight
+      ></UContentToc> -->
+  <!-- <UCard
+    variant="soft"
+    :ui="{
+      root: 'fixed pointer-events-auto max-w-full rounded-full z-50 m-auto top-1/8',
+      body: 'px-4 py-2 sm:px-5 sm:py-2.5'
+    }"
   >
-    <!-- <template #right>
-      <UPageAside>
-        
-      </UPageAside>
-    </template> -->
-    <!-- <UContentToc
-          :links="(demo.sections.map(i => ({
-            id: i.path,
-            text: t(i.title),
-          })) as ContentTocLink[])"
-          highlight
-        ></UContentToc> -->
-    <!-- <UCard
-      variant="soft"
+    <UBreadcrumb
+      :items="breadcrumbItems"
       :ui="{
-        root: 'fixed pointer-events-auto max-w-full rounded-full z-50 m-auto top-1/8',
-        body: 'px-4 py-2 sm:px-5 sm:py-2.5'
+        list: 'flex-nowrap overflow-x-auto',
+        item: 'shrink-0'
+      }"
+    />
+  </UCard> -->
+  <template
+      
+    v-for="(section, i) in demo.sections"
+  >
+    <UPageSection
+      :title="t(section.title)"
+      :id="section.path"
+      :icon="section.icon"
+      :description="t(section.description)"
+      orientation="horizontal"
+      :data-reverse="i % 2 == 0"
+      :features="section.features"
+      :ui="{
+        container: 'w-full',
+        wrapper: 'order-last lg:in-data-[reverse=false]:order-first'
       }"
     >
-      <UBreadcrumb
-        :items="breadcrumbItems"
+      <!-- <USkeleton class="h-100 w-full"></USkeleton> -->
+      <UCarousel
+        v-slot="{item}"
+        :items="[1, 1, 1, 1]"
+        arrows
+        loop
+        dots
         :ui="{
-          list: 'flex-nowrap overflow-x-auto',
-          item: 'shrink-0'
+          controls: 'flex items-center justify-center gap-4 mt-4',
+          arrows: 'contents',
+          prev: 'static translate-y-0 order-1',
+          dots: 'static order-2',
+          next: 'static translate-y-0 order-3',
+          viewport: 'rounded',
         }"
-      />
-    </UCard> -->
-    <template
-        
-      v-for="(section, i) in demo.sections"
-    >
-      <UPageSection
-        :title="t(section.title)"
-        :id="section.path"
-        :icon="section.icon"
-        :description="t(section.description)"
-        orientation="horizontal"
-        :reverse="i % 2 == 0"
-        :features="section.features"
+        :prev="{
+          variant: 'ghost',
+          icon: 'lucide:chevron-left',
+        }"
+        :next="{
+          variant: 'ghost',
+          icon: 'lucide:chevron-right',
+        }"
       >
-        <USkeleton class="h-100 w-full"></USkeleton>
-      </UPageSection>
-      <!-- <USeparator></USeparator> -->
-    </template>
-  </UPage>
+        <!-- <USkeleton class="h-100 w-full"></USkeleton> -->
+        <!-- <img
+          src="https://picsum.photos/640/728"
+          width="320"
+          height="364"
+          alt="Illustration"
+          class="w-full rounded-lg"
+          loading="lazy"
+        /> -->
+        <ProseImg
+          src="https://picsum.photos/640/728"
+          alt="Image"
+        ></ProseImg>
+      </UCarousel>
+    </UPageSection>
+    <USeparator
+      :icon="[
+        // 'lucide:sparkle',
+        // 'lucide:music',
+        'lucide:sparkle',
+        'lucide:audio-waveform',
+        'lucide:audio-lines',
+        'lucide:activity',
+      ][i % 4]"
+      :ui="{
+        icon: 'text-dimmed',
+        // border: 'border-accented'
+      }"
+    ></USeparator>
+  </template>
+  <UPageSection>
+    <UPageCTA
+      variant="soft"
+      :title="t('These are (some of) the tools I can bring to your projects||Disse er (nogle af) de værktøjer, jeg kan bruge i jeres projekter')"
+      :links="[
+        // {
+        //   label: t('See more of my projects||Se flere af mine projekter'),
+        //   trailingIcon: 'lucide:arrow-right'
+        // },
+        // {
+        //   label: t('Or get in touch')
+        // }
+      ]"
+    >
+      <template #links>
+        <UButton
+          trailing-icon="lucide:arrow-right"
+          :label="t('See more of my projects||Se flere af mine projekter')"
+          size="xl"
+          to="/projects"
+        ></UButton>
+        <ContactMultiIconButton></ContactMultiIconButton>
+      </template>
+    </UPageCTA>
+  </UPageSection>
   
 </template>

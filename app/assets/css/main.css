@@ -1,10 +1,12 @@
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Funnel+Display:wght@300..800&display=swap');
 @import "tailwindcss";
 @import "@nuxt/ui";
 @plugin "@tailwindcss/typography";
 
 @theme static {
-  --font-sans: 'Montserrat', sans-serif;
+  /* --font-sans: 'Montserrat', sans-serif; */
+  --font-sans: 'Funnel Display', sans-serif;
 
   --color-green-50: #EFFDF5;
   --color-green-100: #D9FBE8;

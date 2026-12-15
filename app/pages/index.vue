@@ -214,19 +214,7 @@ const traitPairs = computed(() => {
           variant="subtle"
           to="/projects"
         ></UButton>
-        <MultiIconButton :label="t('Or get in touch||Eller tag kontakt')"
-          :icons="[
-            {
-              icon: info.links.linkedIn.icon,
-              to: info.links.linkedIn.to
-            },
-            {
-              icon: info.links.email.icon,
-              to: info.links.email.to
-            }
-          ]"
-          size="xl"
-        ></MultiIconButton>
+        <ContactMultiIconButton></ContactMultiIconButton>
         <!-- <UFieldGroup>
           <UButton
             size="xl"

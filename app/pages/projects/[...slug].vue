@@ -73,25 +73,26 @@ console.log(surround.value)
               }))"
               :default-value="projects.findIndex(x => x.path == project?.path)"
               :ui="{
-                wrapper: 'mt-0'
+                wrapper: 'mt-0 pb-4',
+                // date: 'hidden',
               }"
             >
               <template #date="{item}">
                 <span>{{ useDate.monthAndYear(item.start) }}</span>
               </template>
               <template #title="{item}">
-                <!-- <ULink :to="item.path">{{ t(item.title) }}</ULink> -->
-                <UButton variant="ghost" :data-current="item.path == project.path" color="neutral" class=" data-[current=true]:text-primary" :to="item.path">
+                <ULink :to="item.path">{{ t(item.title) }}</ULink>
+                <!-- <UButton  variant="ghost" :data-current="item.path == project.path" color="neutral" class=" data-[current=true]:text-primary" :to="item.path">
                   <div class="flex flex-col items-start">
                     <span class="text-dimmed text-xs/5">
                       {{ useDate.monthAndYear(item.start) }}
                     </span>
-                    <!-- <ULink :to="item.path" class="group-hover:">{{ t(item.title) }}</ULink> -->
                     <span class="">
                       {{ t(item.title) }}
                     </span>
                   </div>
-                </UButton>
+                </UButton> -->
+
               </template>
             </UTimeline>
           </div>
