@@ -250,7 +250,12 @@ const breadcrumbItems = computed<BreadcrumbItem[]>(() =>
         //   label: t('Or get in touch')
         // }
       ]"
+      orientation="horizontal"
+      :ui="{
+        body: 'flex justify-center'
+      }"
     >
+      <UIcon name="lucide:toolbox" class="size-50 stroke-1"></UIcon>
       <template #links>
         <UButton
           trailing-icon="lucide:arrow-right"
