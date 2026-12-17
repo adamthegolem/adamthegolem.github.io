@@ -9,7 +9,7 @@ highlightedSkills:
 - user-centered-design
 profile: Integrated design engineer with a 50/50 technical & administrative focus, specializing in 3D CAD layouts, BOMs, & cross-functional project coordination. Combines advanced Autodesk Inventor skills and practical manufacturing insight (KOMPAN, Amfitech) with responsibility for technical documentation & specifications in major projects (Stelton). A structured, detail-oriented team player with fluent English, ready for international travel & eager to relocate back to the Odense area.
 date: 2026-12-13
-status: pending
+status: rejected
 ---
 
 # "Why do you want to be a part of Haarslev?"

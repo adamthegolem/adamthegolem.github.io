@@ -9,7 +9,7 @@ highlightedSkills:
 - user-centered-design
 - project-management
 profile: Integrated design engineer with a 50/50 technical & visual focus, specializing in transforming complex 3D product data into clear, user-friendly technical illustrations & documentation. Combines advanced CAD modeling & extensive Adobe CC experience with primary responsibility for technical documentation in major product development projects. A detail-oriented team player with fluent English, eager to optimize documentation workflows.
-status: pending
+status: rejected
 date: 2026-12-06
 ---
 

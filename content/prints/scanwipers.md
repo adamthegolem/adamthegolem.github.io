@@ -8,6 +8,8 @@ highlightedSkills:
 - project-management
 - user-centered-design
 profile: Integreret designingeniør med et 50/50 teknisk & kommercielt fokus, der kombinerer avanceret Autodesk Inventor & teknisk projektering med sans for kundedialog, indkøb & dokumentation. Har i store udviklingsprojekter haft ansvar for teknisk dokumentation, styklister & specifikationer, & besidder en stærk praktisk & IT-systematisk forståelse. Alsidig & udadvendt holdspiller med flydende engelskkundskaber, der er fuldstændig afklaret med en flytning til Aabenraa-området.
+status: pending
+date: 2026-12-15
 ---
 
 # Alsidig designingeniør med fokus på Inventor & dokumentation

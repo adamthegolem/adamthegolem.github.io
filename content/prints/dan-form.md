@@ -10,6 +10,8 @@ highlightedSkills:
 hiddenSkills:
 - microcontrollers
 profile: Integreret designingeniør med teknisk & brugercentreret fokus, der brænder for at omsætte designoplæg til funktionelle, produktionsklare møbler. Kombinerer avanceret CAD, Adobe CC & praktisk prototype- & værkstedserfaring med primært eller delvist ansvar for teknisk dokumentation og specifikationer. En løsningsorienteret & struktureret holdspiller med flydende engelskkundskaber.
+date: 2026-12-09
+status: rejected
 ---
 
 # Designingeniør med blik for konstruktion, brugervenlighed & funktionelle møbler
