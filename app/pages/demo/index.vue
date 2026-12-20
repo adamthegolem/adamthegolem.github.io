@@ -250,12 +250,20 @@ const breadcrumbItems = computed<BreadcrumbItem[]>(() =>
         //   label: t('Or get in touch')
         // }
       ]"
-      orientation="horizontal"
       :ui="{
         body: 'flex justify-center'
       }"
     >
-      <UIcon name="lucide:toolbox" class="size-50 stroke-1"></UIcon>
+      <!-- <UIcon name="lucide:toolbox" class="size-50 stroke-1"></UIcon> -->
+      <template #header>
+        <h2 class="text-3xl sm:text-4xl text-pretty tracking-tight font-bold text-highlighted text-center">
+          <span class="me-2">{{ t('These are||Disse er') }}</span> 
+          <!-- <span :data-before="t('some of||nogle af')" class="before:content-[attr(data-before)] before:font-hand"></span>  -->
+          <span class="font-hand text-dimmed absolute -translate-y-10 text-lg lg:text-2xl -translate-x-1/2 font-normal rotate-3">{{ t('a few of||nogle af') }}</span>
+          <UIcon name="withicons:chevron-down-sketch" class="text-dimmed absolute -translate-y-5 -translate-x-1/2"></UIcon>
+          <span class="">{{ t(' the skills I can bring to your projects|| de færdigheder, jeg kan bruge i jeres projekter') }}</span>
+        </h2>
+      </template>
       <template #links>
         <UButton
           trailing-icon="lucide:arrow-right"
